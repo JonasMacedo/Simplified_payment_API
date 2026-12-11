@@ -1,0 +1,62 @@
+
+# =====================================
+# BUILD - ARQUIVOS DE COMPILACAO
+# =====================================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+publish/
+
+# =====================================
+# VISUAL STUDIO
+# =====================================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =====================================
+# VISUAL STUDIO CODE
+# =====================================
+.vscode/
+
+# =====================================
+# TESTES
+# =====================================
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# =====================================
+# LOGS E TEMPORARIOS
+# =====================================
+*.log
+*.tmp
+*.temp
+*.cache
+
+# =====================================
+# CONFIGURACOES LOCAIS E SEGREDOS
+# =====================================
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+.env
+.env.*
+!.env.example
+
+# =====================================
+# SISTEMAS OPERACIONAIS
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# PACOTES E DEPENDENCIAS LOCAIS
+# =====================================
+node_modules/
